@@ -35,7 +35,7 @@ Proje, hem geliştirici deneyimini hem de son kullanıcı hızını maksimuma ç
 
 ## 🚀 Kurulum (Ödev Demo Ortamı)
 
-Projeyi 29.04 tarihindeki uygulama dersinde (kendi cihazınızda demo için) çalıştırmak üzere aşağıdaki adımları izleyin.
+ kendi cihazınızda demo için çalıştırmak üzere aşağıdaki adımları izleyin.
 
 ### Ön Koşullar
 
